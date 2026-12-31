@@ -1,0 +1,34 @@
+THIRD-PARTY SPECIFICATIONS AND TRADEMARK NOTICE
+=================================================
+
+1. Project License Scope (MIT)
+------------------------------
+The MIT License in the accompanying LICENSE file applies to the original source
+code, tests, example scripts/notebooks, developer scripts, and documentation
+authored for this project (`src/fortios_api/`, `tests/`, `examples/`, `scripts/`,
+`README.md`, and `docs/`, excluding third-party schemas listed below).
+
+2. Third-Party FortiOS API Schemas
+----------------------------------
+The schema snapshots in `docs/.fortios_api_docs/fortios_schemas/` (`api_v2_cmdb.json`,
+`api_v2_log.json`, `api_v2_monitor.json`, and `api_v2_service.json`) are
+extracted from Fortinet FortiOS `?action=schema` endpoints and remain the
+proprietary intellectual property of Fortinet, Inc.
+
+Those files are included strictly as local API references and code-generation
+inputs and are not covered by the project's MIT License. Redistributing or
+using Fortinet documentation or schema definitions outside your authorized terms
+remains subject to Fortinet, Inc.'s terms of use.
+
+3. Proprietary Credentials & Environment Data
+---------------------------------------------
+Any local credential files or environment-specific device inventories (such as
+`.credentials/config.ini`) contain proprietary or sensitive operational data, are
+excluded from source distribution, and are not covered by the MIT License.
+
+4. Trademarks & Non-Affiliation
+-------------------------------
+This project (`fortios-api`) is an independent, unofficial client library and is
+not affiliated with, endorsed by, sponsored by, or supported by Fortinet, Inc.
+"Fortinet", "FortiGate", and "FortiOS" are trademarks or registered trademarks
+of Fortinet, Inc.

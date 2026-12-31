@@ -1,0 +1,15 @@
+[fortios]
+host = 192.168.1.99
+token = your_fortigate_api_token
+port = 443
+verify_ssl = false
+timeout = 30.0
+vdom = root
+
+[fortios_prod]
+host = fw01.example.com
+token = your_prod_api_token
+port = 8443
+verify_ssl = /etc/ssl/certs/corp-ca.pem
+timeout = 30.0
+vdom = root

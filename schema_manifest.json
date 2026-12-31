@@ -1,0 +1,36 @@
+{
+  "build": 251,
+  "fortios_version": "v8.0.2",
+  "generated_files": {
+    "docs/endpoints_reference.md": "bd6ed546a1064ad41786be4367a0f3d9cc883c63e1e17efc45514d69654e44c9",
+    "src/fortios_api/_spec_metadata.py": "50185b1fef17fe36809a93b939c97a592da1d694839643e9269b51941d32e7b9",
+    "src/fortios_api/endpoints.py": "8fcaf412e5e96c81a9063b377dd0556ebe46b59cb27110a73db80cbc9b179b00"
+  },
+  "retrieved_at": null,
+  "schemas": {
+    "api_v2_cmdb.json": {
+      "build": 251,
+      "fortios_version": "v8.0.2",
+      "sha256": "1eaa0fd0967754703790d72d3d1c2111c6a1d5a645fe8ade096792b68b4b3033"
+    },
+    "api_v2_log.json": {
+      "build": 251,
+      "fortios_version": "v8.0.2",
+      "sha256": "98b96abcb45405b8e1bed876c853595192c79379ba6a0845781e6e379f274fc3"
+    },
+    "api_v2_monitor.json": {
+      "build": 251,
+      "fortios_version": "v8.0.2",
+      "sha256": "140b338b91fa69e213888818cbca0660e3fc7c7837be3cb67cb02c4d43f73815"
+    },
+    "api_v2_service.json": {
+      "build": 251,
+      "fortios_version": "v8.0.2",
+      "sha256": "7db6d2b2daf038c7fdaab73dac9a905ad196c0ecea22a5b6abb273c8c74d0eca"
+    }
+  },
+  "source": "FortiGate REST API schema export",
+  "source_note": "Extracted from a FortiGate using schema_extract.ipynb. The device hostname is omitted; the original retrieval date was not preserved.",
+  "source_revision": "v8.0.2 build 251",
+  "source_url": null
+}
